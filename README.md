@@ -5,6 +5,10 @@ HeatStressBench ERA5 results. The workflows produce pairwise statistics,
 cellwise temperature quantiles and spread maps, and global and country
 classification summaries.
 
+EarthArXiv preprint ([10.31223/X50V5X](https://doi.org/10.31223/X50V5X)) —
+*Not all WBGTs are equal: Global inconsistencies among Liljegren implementations
+and their impact on heat-safety thresholds*
+
 ## Quick start
 
 Use Python 3.12 or newer and uv. From the repository root, install the
